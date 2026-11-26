@@ -1,0 +1,6 @@
+image,width,height,resolution,blur_score,brightness,contrast,exif_orientation,orientation,status,problems
+01221244150011_aadharFront.png,1080,676,Good,147.1,168.4,31.9,1,Landscape,Needs review,low contrast
+7292030868_POA_Front.jpeg,640,480,Low,408.4,184.6,33.2,1,Landscape,Needs review,"low resolution, low contrast"
+9802440099_POA_Front.jpeg,1536,2048,Good,85.1,167.9,29.9,1,Portrait,Needs review,"blurry, low contrast, wrong orientation"
+IPPBAND03606_aadharFront.png,1200,751,Good,388.1,123.2,50.0,1,Landscape,Acceptable,
+IPPBAND03615_aadharFront.png,1200,750,Good,184.8,162.2,47.9,1,Landscape,Acceptable,

@@ -1,0 +1,6 @@
+person_id,name,phone,address,dob,match_score,matched_image,status
+001,Bhavya jain,98XXXXXX01,"12, Sector 14, Hisar, Haryana",18/03/2001,0.64,Untitled Design.png,check manually
+002,S Srinivasulu,98XXXXXX02,"45, Model Town, Rohtak, Haryana",1991,0.7,IPPBAND03615_aadharFront.png,check manually
+003,Mala Suresh,98XXXXXX03,"8, Sector 9, Ambala City, Haryana",25/07/1978,0.8,IPPBAND03606_aadharFront.png,matched
+004,Surender Kumar,98XXXXXX04,"22, Urban Estate, Karnal, Haryana",02/05/1977,0.7,9802440099_POA_Front.jpeg,check manually
+005,Neeraj Shah,98XXXXXX05,"17, Green Park, Gurugram, Haryana",12/07/2002,0.7,7292030868_POA_Front.jpeg,check manually

@@ -1,0 +1,67 @@
+[
+  {
+    "image":"01221244150011_aadharFront.png",
+    "width":1080,
+    "height":676,
+    "resolution":"Good",
+    "blur_score":147.1,
+    "brightness":168.4,
+    "contrast":31.9,
+    "exif_orientation":1,
+    "orientation":"Landscape",
+    "status":"Needs review",
+    "problems":"low contrast"
+  },
+  {
+    "image":"7292030868_POA_Front.jpeg",
+    "width":640,
+    "height":480,
+    "resolution":"Low",
+    "blur_score":408.4,
+    "brightness":184.6,
+    "contrast":33.2,
+    "exif_orientation":1,
+    "orientation":"Landscape",
+    "status":"Needs review",
+    "problems":"low resolution, low contrast"
+  },
+  {
+    "image":"9802440099_POA_Front.jpeg",
+    "width":1536,
+    "height":2048,
+    "resolution":"Good",
+    "blur_score":85.1,
+    "brightness":167.9,
+    "contrast":29.9,
+    "exif_orientation":1,
+    "orientation":"Portrait",
+    "status":"Needs review",
+    "problems":"blurry, low contrast, wrong orientation"
+  },
+  {
+    "image":"IPPBAND03606_aadharFront.png",
+    "width":1200,
+    "height":751,
+    "resolution":"Good",
+    "blur_score":388.1,
+    "brightness":123.2,
+    "contrast":50.0,
+    "exif_orientation":1,
+    "orientation":"Landscape",
+    "status":"Acceptable",
+    "problems":""
+  },
+  {
+    "image":"IPPBAND03615_aadharFront.png",
+    "width":1200,
+    "height":750,
+    "resolution":"Good",
+    "blur_score":184.8,
+    "brightness":162.2,
+    "contrast":47.9,
+    "exif_orientation":1,
+    "orientation":"Landscape",
+    "status":"Acceptable",
+    "problems":""
+  }
+]
